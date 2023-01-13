@@ -1,3 +1,12 @@
+Notes :
+
+Time Series Data Should be
+   - Date format should be in DATE DTYPE
+   - Index_col should be DATE
+
+
+
+
 Welcome to the ARIMA wiki!
 
 •	Time series: when all other factors are constant prediction of future values.
